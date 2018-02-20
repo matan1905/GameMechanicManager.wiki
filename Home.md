@@ -22,6 +22,7 @@ game mechanic manager is a library that allows you to code the logic part of you
 ## Components of Game Mechanic Manager (GMM from now on)
 <Add a diagram of how this works>
 GMM uses:
+
 * GameMechanics objects to handle events and send notifications
 * Setting Object, to store and change key-value settings
 * Datasource, to persist data
